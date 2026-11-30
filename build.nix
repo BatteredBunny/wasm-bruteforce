@@ -78,8 +78,8 @@ stdenv.mkDerivation (finalAttrs: {
     fetcherVersion = 4;
     hash =
       if stdenv.hostPlatform.isDarwin then
-        "sha256-63DULUraN7sY3dZloUGyFRkrk2yIaf2dKzKN355jvsM="
+        "sha256-i9DUh8gYZHAIrNB7H2Tm+WGu6z0j5t5eqFvnH3H+a1Y="
       else
-        "sha256-63DULUraN7sY3dZloUGyFRkrk2yIaf2dKzKN355jvsM=";
+        "sha256-i9DUh8gYZHAIrNB7H2Tm+WGu6z0j5t5eqFvnH3H+a1Y=";
   };
 })
